@@ -1,0 +1,64 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.secret
+*.secrets.json
+
+# Azure local configuration
+.azure/
+.azureprofile
+azureProfile.json
+accessTokens.json
+az.json
+
+# Local deployment parameters
+*.local.json
+*.local.bicepparam
+*.parameters.local.json
+
+# Certificates and private keys
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+
+# Terraform (future integration)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+tmp/
+
+# Private infrastructure data
+private/
+screenshots/private/
+*.rdp
+*.ovpn
+
+# IDE and editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (future automation)
+__pycache__/
+*.pyc
+.venv/
+venv/
